@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.between{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.direct{
+    display: flex;
+    flex-direction: column;
+}
+
+.center-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.background{
+    min-height: 600px;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}    
+
+
+.header .tophead{
+    display: flex;
+    height: 30px;
+} 
+
+.header .tophead .part{
+    width: 90%;
+    height: 100%;
+    border: 2px solid black;
+}
+
+.header .tophead .part:nth-child(2){
+    width: 10%;
+    height: 100%;
+}
+
+.header .tophead .part a h6{
+    color: black;
+}
+
+.header .bottomhead{
+    padding: 0 50px;
+    height: 70px;
+    border: 2px solid black;
+    position: relative;
+}
+.header .bottomhead .home{
+    display: flex;
+    gap: 40px;
+}
+.header .bottomhead .home h4{
+    
+    color: gray;
+    font-size: 20px;
+    
+}
+
+.header .bottomhead .img{
+    position: absolute;
+    left: 45%;
+}
+
+.section{
+    gap: 20px;
+}
+.section .bodypart {
+    height: 600px;
+    position: relative;
+     
+}
+.section .bodypart .layer1{
+    gap: 20px;
+    position: absolute;
+    top: 35%;
+    left: 25%;
+   
+}
+.section .bodypart .layer1 h3{
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 1px 3px RGBA(0, 0, 0, 0.1);
+    font-size: 20px;
+}
+.section .bodypart .layer1 h1{
+    color: #fff;
+    text-shadow: 0 2px 3px RGBA(0, 0, 0, 0.1);
+    font-size: 70px;
+    line-height: 1em;
+    letter-spacing: .04em;
+}
+.section .bodypart .layer1 button{
+    height: 40px;
+    width: 25%;
+    
+}
+.section .bodypart .layer1 button h3{
+    font-size: 20px;
+    text-transform: uppercase;
+    color: gray;
+    line-height: 1em;
+    
+}
+
+.section .bodypart2{
+    height: 600px;
+    padding: 90px;
+    display: flex;
+    gap: 20px;
+}
+
+.section .bodypart2 .innerpart {
+    height: 100%;
+    width: 100%;
+}
+
+.section .bodypart2 .innerpart a{
+    height: 100%;
+    display: flex;
+    text-decoration: none;
+    flex-direction: column;
+    gap: 30px;
+}
+/* .section .bodypart2 .innerpart a:hover{
+    background-color: grey;
+}
+.section .bodypart2 .innerpart a:hover .text:hover{
+    background-color:transparent;
+    
+} */
+
+.section .bodypart2 .innerpart a .pic{
+    height: 90%;
+    /* background-color: green; */
+}
+.section .bodypart2 .innerpart a .text h3{
+    font-size: 20px;
+    color: gray;
+}
+
+.section .bodypart3{
+    height: 600px; 
+    position: relative;  
+}
+
+.section .bodypart3 .text{
+    position: absolute;
+    flex-direction: column;
+    color: white;
+    top: 35%;
+    left: 37%;
+    gap: 20px;
+}
+
+.section .bodypart3 .text h3{
+    font-family: 'nimbus-sans-extended', arial;
+    font-size: 2.25em;
+    font-weight: bold;
+    line-height: 1.3em;
+    letter-spacing: .07em;
+}
+
+.section .bodypart3 .text button{
+    height: 40px;
+    width: 50%;
+}  
+.section .bodypart3 .text button h4{
+    font-size: 18px;
+    text-transform: uppercase;
+    color: black;
+    line-height: 1em;
+    font-weight: bold;
+}
+
+.section .bodypart4 {
+    height: 550px;
+    padding: 25px 90px ;
+}
+/* .section .bodypart4 .head{
+} */
+.section .bodypart4 .semipart{
+    display: flex;
+    gap: 20px;
+    height: 90%;
+}
+
+.section .bodypart4 .semipart .innerpart{
+    height: 100%;
+    /* background-color: blue; */
+}
+
+.section .bodypart4 .semipart .innerpart a{
+    height: 100%;
+    display: flex;
+    text-decoration: none;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section .bodypart4 .semipart .innerpart a .pic{
+    height: 50%;
+    /* background-color: green; */
+}
+.section .bodypart4 .semipart .innerpart a:hover{
+    transform: translateY(-5px);
+}
+
+.section .bodypart4 .semipart .innerpart a .text{
+    gap: 10px;
+    height: 30%;
+}
+.section .bodypart4 .semipart .innerpart a .text h2{
+    font-size: 22px;
+    word-break: break-all;
+    color: black;
+}
+.section .bodypart4 .semipart .innerpart a .text p{
+    color: black;
+    line-height: 1.2em;
+    font-weight: 0;
+    align-items: left;
+    font-size: 16px;
+}
+.section .bodypart4 .semipart .innerpart a .text .tt{
+    display: flex;
+    gap: 5px;
+    align-items: baseline;
+    font-size: 13px;
+}
+
+.section .bodypart5{
+    height: 300px;
+    position: relative;
+}
+
+.section .bodypart5 .body{
+    position: absolute;
+    flex-direction: column;
+    gap: 15px;
+    color: white;
+    top: 100px;
+    left: 34%;
+}
+.section .bodypart5 .body h4{
+    font-size: 18px;
+    letter-spacing: 0;
+}
+.section .bodypart5 .body p{
+    font-size: 17px;
+    font-weight: bold;
+}
+.section .bodypart5 .body .sign-up{
+    display: flex;
+}
+.section .bodypart5 .body .sign-up .email{
+    height: 40px;
+    width: 350px;
+    background-color: aqua;
+}
+.section .bodypart5 .body .sign-up .email input{
+    height: 100%;
+    width: 100%;
+    padding: 0 10px;
+    font-size: 15px;
+    color:black;
+    border: none;
+}
+.section .bodypart5 .body .sign-up .button{
+    width: 40%;
+    color: white;
+    background-color: #b7b09c;
+    border: none;
+    
+}
+.section .bodypart5 .body .sign-up .button:hover{
+    background-color: gray;
+}
+
+.footer{
+    height: 400px;
+    background-color: white;
+    padding: 80px 25px ;
+    display: flex;
+    gap: 80px;
+    position: relative;
+}
+.footer .layer1{
+    gap: 20px;
+    align-self:left;
+    justify-content: left;
+    
+}
+.footer .layer1 .contact .details{
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    
+}
+.footer .layer1 .contact{
+    align-self:left;
+    justify-content: left;
+    gap: 10px;
+}
+
+.footer .layer2{
+    display: flex;
+    gap: 150px;
+}
+.footer .layer2 .sub{
+    gap: 20px;
+}
+.footer .layer2 .sub .about .set a{
+    text-decoration: none;
+    color: black;
+    font-weight: 0;
+}
+.footer .layer2 .sub .about{
+    display: flex;
+    gap: 20px;
+}
+
+.footer .layer2 .sub .set{
+    display: flex;
+    gap: 20px;
+    align-items: left;
+    justify-content: left;
+    font-size: 12px;
+}
+
+.footer .layer2 .page{
+    gap: 20px;
+}
+.footer .layer2 .page .social{
+    display: flex;
+    gap: 30px;
+}
+.footer .svg{
+    position: absolute;
+    right: 10px;
+}
+
+body .fixed{
+    height: 60px;
+    width: 100%;
+    background-color: gray;
+    position: fixed;
+    bottom: 0;
+}
